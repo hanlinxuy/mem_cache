@@ -1,0 +1,36 @@
+screenshot:
+  interval_seconds: 60
+  monitor: 0
+  format: "png"
+
+retention:
+  days: 7
+  max_screenshots: 1000
+
+ocr:
+  enabled: true
+  language: "eng"
+
+summaries:
+  enabled: true
+  interval_screenshots: 10
+
+storage:
+  screenshots_dir: "data/screenshots"
+  ocr_texts_dir: "data/ocr_texts"
+  summaries_dir: "data/summaries"
+  user_profile_dir: "data/user_profile"
+  chroma_db_dir: "data/chroma_db"
+
+embedding:
+  model: "sentence-transformers/all-MiniLM-L6-v2"
+  device: "cpu"
+
+llm:
+  provider: "openai"
+  model: "gpt-4"
+  api_key_env: "OPENAI_API_KEY"
+
+search:
+  top_k: 5
+  min_similarity: 0.5

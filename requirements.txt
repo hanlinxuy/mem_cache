@@ -1,0 +1,9 @@
+mss
+pytesseract
+Pillow
+openai
+chromadb
+sentence-transformers
+schedule
+pyyaml
+pydantic
